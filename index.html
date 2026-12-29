@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
 <style>
 /* --p and --a are the selected team's colours, set by script. The page is light by design, like the team sites. */
-:root{--p:#0e2240;--a:#fec524;--on-a:#111;--ink:#14161a;--mute:#565b64;--line:#d9dce1;--soft:#f2f3f5;--bg:#fff;--d:"Barlow Condensed","Arial Narrow",Impact,sans-serif}
+:root{--p:#3b1f78;--a:#79c2ee;--on-a:#111;--ink:#14161a;--mute:#565b64;--line:#d9dce1;--soft:#f2f3f5;--bg:#fff;--d:"Barlow Condensed","Arial Narrow",Impact,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);color-scheme:light;font:16px/1.5 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
@@ -283,7 +283,7 @@ function sample(){
   return out;
 }
 
-const DEF={team:'DEN',peers:['BOS','LAL','GSW','NYK','MIA'],kind:'all',goal:'views',win:'28',v:2,wf:3,wt:3,we:4,mv:3,opt:0,hv:'all',sort:'new',added:[],gone:[],own:null};
+const DEF={team:'UTA',peers:['BOS','LAL','GSW','NYK','MIA'],kind:'all',goal:'views',win:'28',v:2,wf:3,wt:3,we:4,mv:3,opt:0,hv:'all',sort:'new',added:[],gone:[],own:null};
 let S={...DEF},base=sample(),show=10,R,KEY='team-video-scorecard-1',drafts=['af','ad','afo','av','al','ac','csv'];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const posts=()=>{const g=new Set(S.gone);return(S.own||base).concat(S.added).filter(x=>!g.has(x.id))};
